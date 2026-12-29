@@ -1,353 +1,353 @@
 {
-  "scraped_at": "2026-12-29T02:26:27.581059+00:00",
+  "scraped_at": "2026-12-29T09:55:34.125852+00:00",
   "poll_interval": 15,
   "events": {
     "cardiff": {
       "event_id": "cardiff",
-      "fetched_at": "2026-12-29T02:26:26.367498+00:00",
+      "fetched_at": "2026-12-29T09:55:32.833753+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "birmingham": {
       "event_id": "birmingham",
-      "fetched_at": "2026-12-29T02:26:26.367508+00:00",
+      "fetched_at": "2026-12-29T09:55:32.833763+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "london-excel": {
       "event_id": "london-excel",
-      "fetched_at": "2026-12-29T02:26:26.367511+00:00",
+      "fetched_at": "2026-12-29T09:55:32.833765+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "berlin": {
       "event_id": "berlin",
-      "fetched_at": "2026-12-29T02:26:27.580658+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125389+00:00",
       "status": "ok",
       "vivenu_id": "698272f225feb1c40eb86297",
       "divisions": {}
     },
     "hamburg": {
       "event_id": "hamburg",
-      "fetched_at": "2026-12-29T02:26:27.580876+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125665+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "heerenveen": {
       "event_id": "heerenveen",
-      "fetched_at": "2026-12-29T02:26:27.580882+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125673+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "maastricht": {
       "event_id": "maastricht",
-      "fetched_at": "2026-12-29T02:26:27.580885+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125678+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "utrecht": {
       "event_id": "utrecht",
-      "fetched_at": "2026-12-29T02:26:27.580888+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125682+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "gent": {
       "event_id": "gent",
-      "fetched_at": "2026-12-29T02:26:27.580890+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125685+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "riga": {
       "event_id": "riga",
-      "fetched_at": "2026-12-29T02:26:27.580892+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125689+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "barcelona-may": {
       "event_id": "barcelona-may",
-      "fetched_at": "2026-12-29T02:26:27.580895+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125693+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "barcelona-nov": {
       "event_id": "barcelona-nov",
-      "fetched_at": "2026-12-29T02:26:27.580897+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125697+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "valencia": {
       "event_id": "valencia",
-      "fetched_at": "2026-12-29T02:26:27.580900+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125700+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "tenerife": {
       "event_id": "tenerife",
-      "fetched_at": "2026-12-29T02:26:27.580902+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125703+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "lyon": {
       "event_id": "lyon",
-      "fetched_at": "2026-12-29T02:26:27.580904+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125706+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "bordeaux": {
       "event_id": "bordeaux",
-      "fetched_at": "2026-12-29T02:26:27.580906+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125709+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "nice-oct": {
       "event_id": "nice-oct",
-      "fetched_at": "2026-12-29T02:26:27.580908+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125713+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "paris-dec": {
       "event_id": "paris-dec",
-      "fetched_at": "2026-12-29T02:26:27.580910+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125716+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "lisboa": {
       "event_id": "lisboa",
-      "fetched_at": "2026-12-29T02:26:27.580913+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125719+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "rimini": {
       "event_id": "rimini",
-      "fetched_at": "2026-12-29T02:26:27.580915+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125722+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "rome": {
       "event_id": "rome",
-      "fetched_at": "2026-12-29T02:26:27.580917+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125726+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "milan": {
       "event_id": "milan",
-      "fetched_at": "2026-12-29T02:26:27.580920+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125729+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "frankfurt": {
       "event_id": "frankfurt",
-      "fetched_at": "2026-12-29T02:26:27.580923+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125733+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "dusseldorf": {
       "event_id": "dusseldorf",
-      "fetched_at": "2026-12-29T02:26:27.580925+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125737+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "karlsruhe": {
       "event_id": "karlsruhe",
-      "fetched_at": "2026-12-29T02:26:27.580932+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125740+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "dublin": {
       "event_id": "dublin",
-      "fetched_at": "2026-12-29T02:26:27.580937+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125743+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "geneva": {
       "event_id": "geneva",
-      "fetched_at": "2026-12-29T02:26:27.580942+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125746+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "oslo": {
       "event_id": "oslo",
-      "fetched_at": "2026-12-29T02:26:27.580946+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125749+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "helsinki-may": {
       "event_id": "helsinki-may",
-      "fetched_at": "2026-12-29T02:26:27.580950+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125753+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "helsinki-dec": {
       "event_id": "helsinki-dec",
-      "fetched_at": "2026-12-29T02:26:27.580955+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125755+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "gdansk": {
       "event_id": "gdansk",
-      "fetched_at": "2026-12-29T02:26:27.580958+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125758+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "poznan": {
       "event_id": "poznan",
-      "fetched_at": "2026-12-29T02:26:27.580962+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125761+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "stockholm-wc": {
       "event_id": "stockholm-wc",
-      "fetched_at": "2026-12-29T02:26:27.580965+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125764+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "new-york": {
       "event_id": "new-york",
-      "fetched_at": "2026-12-29T02:26:27.580968+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125766+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "washington": {
       "event_id": "washington",
-      "fetched_at": "2026-12-29T02:26:27.580972+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125769+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "salt-lake-city": {
       "event_id": "salt-lake-city",
-      "fetched_at": "2026-12-29T02:26:27.580975+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125771+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "boston": {
       "event_id": "boston",
-      "fetched_at": "2026-12-29T02:26:27.580979+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125774+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "dallas": {
       "event_id": "dallas",
-      "fetched_at": "2026-12-29T02:26:27.580983+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125777+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "tampa": {
       "event_id": "tampa",
-      "fetched_at": "2026-12-29T02:26:27.580986+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125796+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "denver": {
       "event_id": "denver",
-      "fetched_at": "2026-12-29T02:26:27.580990+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125799+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "nashville": {
       "event_id": "nashville",
-      "fetched_at": "2026-12-29T02:26:27.580993+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125801+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "anaheim": {
       "event_id": "anaheim",
-      "fetched_at": "2026-12-29T02:26:27.580996+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125804+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "ottawa": {
       "event_id": "ottawa",
-      "fetched_at": "2026-12-29T02:26:27.581000+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125807+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "toronto": {
       "event_id": "toronto",
-      "fetched_at": "2026-12-29T02:26:27.581004+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125810+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "vancouver": {
       "event_id": "vancouver",
-      "fetched_at": "2026-12-29T02:26:27.581008+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125813+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "mexico-city": {
       "event_id": "mexico-city",
-      "fetched_at": "2026-12-29T02:26:27.581012+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125816+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "sydney": {
       "event_id": "sydney",
-      "fetched_at": "2026-12-29T02:26:27.581015+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125819+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "hong-kong": {
       "event_id": "hong-kong",
-      "fetched_at": "2026-12-29T02:26:27.581018+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125822+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "chiba": {
       "event_id": "chiba",
-      "fetched_at": "2026-12-29T02:26:27.581022+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125825+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "incheon": {
       "event_id": "incheon",
-      "fetched_at": "2026-12-29T02:26:27.581025+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125827+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "seoul": {
       "event_id": "seoul",
-      "fetched_at": "2026-12-29T02:26:27.581029+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125830+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "hangzhou": {
       "event_id": "hangzhou",
-      "fetched_at": "2026-12-29T02:26:27.581033+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125833+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "jakarta": {
       "event_id": "jakarta",
-      "fetched_at": "2026-12-29T02:26:27.581037+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125835+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "delhi": {
       "event_id": "delhi",
-      "fetched_at": "2026-12-29T02:26:27.581041+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125838+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "buenos-aires": {
       "event_id": "buenos-aires",
-      "fetched_at": "2026-12-29T02:26:27.581045+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125841+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "johannesburg-may": {
       "event_id": "johannesburg-may",
-      "fetched_at": "2026-12-29T02:26:27.581049+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125844+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "johannesburg-nov": {
       "event_id": "johannesburg-nov",
-      "fetched_at": "2026-12-29T02:26:27.581052+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125847+00:00",
       "status": "not_on_sale",
       "divisions": {}
     },
     "cape-town-aug": {
       "event_id": "cape-town-aug",
-      "fetched_at": "2026-12-29T02:26:27.581055+00:00",
+      "fetched_at": "2026-12-29T09:55:34.125849+00:00",
       "status": "not_on_sale",
       "divisions": {}
     }
